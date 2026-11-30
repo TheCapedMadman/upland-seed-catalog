@@ -18,6 +18,7 @@
     { "name": "Forsythia",               "floorUpx": 1000, "category": "shrub"  },
     { "name": "Gardenia",                "floorUpx": 1000, "category": "shrub"  },
     { "name": "Iris",                    "floorUpx": 1000, "category": "flower" },
+    { "name": "Juniper Shrub",           "floorUpx": 1000, "category": "shrub"  },    
     { "name": "Lawn Grass",              "floorUpx": 1000, "category": "shrub"  },
     { "name": "Lavender",                "floorUpx": 500,  "category": "flower" },
     { "name": "Lemon Tree",              "floorUpx": 1000, "category": "tree"   },
