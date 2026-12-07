@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-07",
   "seeds": [
     { "name": "Apple Tree",              "floorUpx": 1000, "category": "tree"   },
     { "name": "Arborvitae",              "floorUpx": 285,  "category": "shrub"  },
@@ -17,6 +17,7 @@
     { "name": "Flowering Dogwood",       "floorUpx": 1000, "category": "tree"   },
     { "name": "Forsythia",               "floorUpx": 1000, "category": "shrub"  },
     { "name": "Gardenia",                "floorUpx": 1000, "category": "shrub"  },
+    { "name": "Hibiscus",                "floorUpx": 1000, "category": "flower" },
     { "name": "Iris",                    "floorUpx": 1000, "category": "flower" },
     { "name": "Juniper Shrub",           "floorUpx": 1000, "category": "shrub"  },    
     { "name": "Lawn Grass",              "floorUpx": 1000, "category": "shrub"  },
