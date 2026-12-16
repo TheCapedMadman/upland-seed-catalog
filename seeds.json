@@ -35,6 +35,7 @@
     { "name": "Petunia",                 "floorUpx": 1000, "category": "flower" },
     { "name": "Pine Tree",               "floorUpx": 325,  "category": "tree"   },
     { "name": "Pink Rose",               "floorUpx": 475,  "category": "flower" },
+    { "name": "Pomegranate Tree",        "floorUpx": 1000, "category": "tree"   },    
     { "name": "Purple Tulip",            "floorUpx": 3350, "category": "flower" },
     { "name": "Purple-White Calla Lily", "floorUpx": 1000, "category": "flower" },
     { "name": "Red Hot Poker",           "floorUpx": 1000, "category": "flower" },
